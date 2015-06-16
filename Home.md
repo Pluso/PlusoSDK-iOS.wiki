@@ -4,7 +4,7 @@ Welcome to the PlusoSDK-iOS wiki!
 ## Installation
 Add PlusoSDK.framework into **Embedded binaries** of your target.
 
-![Add to embedded binaries](https://github.com/RV-Labs/PlusoSDK-iOS/blob/master/images/screen1.png)
+![Add to embedded binaries](https://github.com/Pluso/PlusoSDK-iOS/blob/master/images/screen1.png)
 
 You have to initialize PlusoSDK with your API key in AppDelegate
 
@@ -63,7 +63,7 @@ override func viewDidLoad() {
 
 In Interface Builder
 
-![Set class of view in storyboard or xib](https://github.com/RV-Labs/PlusoSDK-iOS/blob/master/images/screen2.png)
+![Set class of view in storyboard or xib](https://github.com/Pluso/PlusoSDK-iOS/blob/master/images/screen2.png)
 
 or in code:
 
@@ -145,7 +145,7 @@ You can customize your action bar both in IB and code.
 
 In IB use the following attributes:
 
-![Set class of view in storyboard or xib](https://github.com/RV-Labs/PlusoSDK-iOS/blob/master/images/screen3.png)
+![Set class of view in storyboard or xib](https://github.com/Pluso/PlusoSDK-iOS/blob/master/images/screen3.png)
 
 In code:
 
@@ -163,4 +163,4 @@ actionBar.barColor = UIColor.blackColor()
 actionBar.buttonsColor = UIColor.whiteColor()
 ```
 
-![Set class of view in storyboard or xib](https://github.com/RV-Labs/PlusoSDK-iOS/blob/master/images/screen4.png)
+![Set class of view in storyboard or xib](https://github.com/Pluso/PlusoSDK-iOS/blob/master/images/screen4.png)
