@@ -75,6 +75,7 @@ actionBar.type = PLSDKActivityTypeRate;
 actionBar.feedbackEmail = @"support@youremail.com";
 actionBar.shareURLString = @"https://itunes.apple.com/ru/app/luuk-zakazi-manikur-ukladku/id931968289?l=en&mt=8";
 actionBar.delegate = self;
+[view addSubview:actionBar];
 ```
 
 Swift
@@ -85,6 +86,7 @@ actionBar.type = PLSDKActivityType.Rate
 actionBar.feedbackEmail = "support@youremail.com"
 actionBar.shareURLString = "https://itunes.apple.com/ru/app/luuk-zakazi-manikur-ukladku/id931968289?l=en&mt=8"
 actionBar.delegate = self
+view.addSubview(actionBar)
 ```
 
 You should implement delegate method
